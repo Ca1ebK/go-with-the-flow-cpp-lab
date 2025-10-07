@@ -1,5 +1,10 @@
-#include <string>
+#include "heat_flow.hpp"
 
-void tick() {
-  std::cout << "Implement your code here!" << std::endl;
+void HeatFlow::tick() {
+  // TODO: implement this method
+}
+
+
+std::vector<int> HeatFlow::getRod() {
+  // TODO: implement this method
 }

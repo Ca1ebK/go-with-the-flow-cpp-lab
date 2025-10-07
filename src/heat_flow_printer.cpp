@@ -1,5 +1,5 @@
-#include <string>
+#include "heat_flow_printer.hpp"
 
-std::string pretty_print() {
+std::string HeatFlowPrinter::pretty_print() {
    return "Implement your code here!";
 }
