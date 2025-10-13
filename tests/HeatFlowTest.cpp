@@ -10,7 +10,6 @@ TEST_CASE("Empty sources and sinks") {
     HeatFlowConfig config(50.0, 5, 0.1, empty);
     HeatFlow hf(config);
 
-    // Initial rod should all be 50.0
     auto rod = hf.getRod();
     REQUIRE(rod.size() == 5);
     for (float temp : rod) {
@@ -23,7 +22,6 @@ TEST_CASE("Single source") {
     HeatFlowConfig config(50.0f, 5, 0.1f, sources);
     HeatFlow hf(config);
 
-    // After first tick, source should be set
     hf.tick();
     auto rod = hf.getRod();
     REQUIRE(rod[2] == 100.0f);
@@ -34,7 +32,6 @@ TEST_CASE("Many sources") {
     HeatFlowConfig config(10.0f, 6, 0.1f, sources);
     HeatFlow hf(config);
 
-    // After first tick, source should be set
     hf.tick();
     auto rod = hf.getRod();
     REQUIRE(rod[0] == 100.0f);
